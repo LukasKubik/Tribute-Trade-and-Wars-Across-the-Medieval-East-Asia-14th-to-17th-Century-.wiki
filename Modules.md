@@ -6,7 +6,7 @@ Introduction to the course including requirements for attest. In the second half
 2.	Institutional crisis in Koryǒ and the rise of Yi dynasty.
 3.	From Muromachi to Kamakura Japan.
 
-### Module 2: Tribute System of the Ming**
+### Module 2: Tribute System of the Ming
 1.	The Ming maritime policy (trade voyages, sea trade prohibition, tribute system).
 2.	Intercultural diplomacy, envoys and escorts (trade routes, tally trade).
 3.	Chosŏn as a negotiator between China and Japan.
